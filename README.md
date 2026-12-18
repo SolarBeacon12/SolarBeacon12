@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi everyone, I'm SolarBeacon12 🛠️
 
-<!--
-**SolarBeacon12/SolarBeacon12** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Product engineer. Make it work, make it right, make it fast.
 
-Here are some ideas to get you started:
+**Tech I use:** `Python` · `Kotlin & Android` · `Haskell` · `Python & FastAPI` · `Python & Django` · `Zig`
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### A few things about me
+
+- 💬 Ask me about automation
+- 🎯 Interested in Linux and debugging
+
+### On my radar
+
+- Linux
+- debugging
+- testing
+
+### These days
+
+- 🧪 Exploring clean code
+- 📍 Around Minneapolis, USA
+- 📚 Learning R and Rust
+
+### Spoken languages
+
+- Speaks Korean
+
+_Cheers!_
